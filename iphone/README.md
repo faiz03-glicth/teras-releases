@@ -13,7 +13,7 @@ Teras is not on the App Store yet. You can still install it for free with your o
 3. Plug in your iPhone with a cable, unlock it and tap **Trust**.
 4. Open Sideloadly, drag the `.ipa` file in, type your Apple ID and press **Start**.
 5. On your iPhone, open **Settings → General → VPN & Device Management**, tap your Apple ID and tap **Trust**.
-6. On iOS 16 or newer, turn on **Settings → Privacy & Security → Developer Mode**, then restart your iPhone.
+6. **Turn on Developer Mode** (iOS 16 or newer, one time only): **Settings → Privacy & Security → Developer Mode → On**, then restart your iPhone and tap **Turn On** when it asks. Teras won't open without it. Don't see the switch? It shows up after step 4, so install first, then come back here.
 
 Done. Open Teras.
 
