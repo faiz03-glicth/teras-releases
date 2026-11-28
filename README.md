@@ -62,7 +62,7 @@ Choose the body your muscle maps are drawn on, in Settings → Body model. It sh
 | Phone | File | How to install |
 |---|---|---|
 | Android | `teras-beta-x.x.x.apk` | Open the file on your phone. If Android asks, allow installs from your browser or file manager. |
-| iPhone | `teras-beta-x.x.x-unsigned.ipa` | Install it from a computer with Sideloadly or AltStore, signed with your Apple ID (a free one works). Then trust the app under Settings, General, VPN & Device Management. |
+| iPhone | `teras-beta-x.x.x-unsigned.ipa` | Free with your own Apple ID, using Sideloadly on a computer. Step by step: [Install on iPhone](iphone/README.md). |
 
 Updating keeps your data. Install the new version over the old one.
 
