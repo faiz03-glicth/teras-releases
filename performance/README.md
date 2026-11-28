@@ -1,6 +1,43 @@
 # Performance
 
-**Published 9 November 2026.** Last updated 21 November 2026 (0.7.0).
+**Published 9 November 2026.** Last updated 28 November 2026 (0.1.9, build 7).
+
+## 0.1.9: a fairer way to measure
+
+**What changed in how we measure.** Earlier rounds drove the phone with a test tool (Maestro) that reads the
+whole screen between every tap and swipe. That reading slows the phone itself, so every build looked 25–55%
+janky, old and new alike. This round the test tool only opens each screen; the scrolling is done with plain
+touch swipes, and each frame is timed from a system trace (Perfetto). The numbers below are far lower because
+they now measure Teras, not the tool. They cannot be compared with the tables further down.
+
+Same phone (Android 16, Mali-G57, 60 Hz), release test builds made from the same code as 0.1.9, battery
+27–29 °C, not charging. The goal is every frame within 16.7 ms (one frame at 60 Hz).
+
+| Screen (scrolled up and down 8–12 times) | Frames over 16.7 ms | 95% of frames under | Slowest frame |
+|---|---:|---:|---:|
+| Home | 0.2% | 10 ms | 17.2 ms |
+| Profile | 0.4% | 8 ms | 20.9 ms ¹ |
+| Calendar | 0.2% | 7.8 ms | 16.9 ms |
+| Records | 0.1% | 6 ms | 17.0 ms |
+| Exercise detail | 0% | 6.5 ms | 12.4 ms |
+| Exercise library | 0.1% | 8.6 ms | 17.4 ms |
+| Start-up (cold, 3 runs) | | | 1,093–1,130 ms |
+
+¹ That frame landed while Android was freeing memory in the background, not while Teras was drawing.
+
+**What 0.1.9 changes for speed and battery**
+- The month sheet's day keys keep their place as you swipe months, so they are reused instead of rebuilt
+  (its slowest frames dropped from 109 to 77 ms in the old test).
+- The workout clock stops redrawing while the phone is locked or Teras is in the background. The time and the
+  rest alarm still come from the real clock.
+- Screens you are not looking at are frozen, so they do no work behind the one on screen.
+- Light mode keeps soft shadows only on small keys, the gold key and the main card. A blurred shadow under
+  every History card was tried and dropped: it doubled History's frame cost (1.1% of frames late, 95% under 14.5 ms).
+
+**Not measured yet.** 0.1.8 was not re-measured with the new method, so this round has no before-and-after.
+Next round: 0.1.8 and 0.1.9 side by side on the same phone, plus switching tabs, the wave, a live workout and
+battery over 10 minutes locked.
+
 
 ## 0.7.0: stress tests
 
