@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/faiz03-glicth/teras-releases/releases/tag/prod-v0.1.8"><b>Download Teras 0.1.8 (Prod)</b></a>
+  <a href="https://github.com/faiz03-glicth/teras-releases/releases/tag/prod-v0.1.9"><b>Download Teras 0.1.9 (Prod)</b></a>
   &nbsp;·&nbsp; Android and iPhone &nbsp;·&nbsp; Bahasa Melayu and English
 </p>
 
@@ -22,15 +22,14 @@
 
 ## Latest release
 
-**Teras 0.1.8 (build 6), Prod**, 24 November 2026
+**Teras 0.1.9 (build 7), Prod**, 29 November 2026
 
-- Supersets, drop sets and pyramids; weight per hand and bodyweight sets; hold to reorder.
-- History Workout with search, and repeat any past workout.
-- Import from Hevy, Strong or FitNotes; export and back up your data.
-- Training stats: estimated 1RM, hard sets, recovery, bodyweight trend and goal.
-- 53 new exercises, Smith machine and BOSU ball.
+- Winter: a new look on the theme wheel, with a day and a night, and Winter share pictures.
+- Switching themes no longer stutters.
+- A month summary on History and your recent exercises first in the library.
+- Send feedback from Settings; the workout clock rests while the phone is locked.
 
-[Download Teras 0.1.8](https://github.com/faiz03-glicth/teras-releases/releases/tag/prod-v0.1.8) · [Prod history](prod/README.md) · [All releases](https://github.com/faiz03-glicth/teras-releases/releases)
+[Download Teras 0.1.9](https://github.com/faiz03-glicth/teras-releases/releases/tag/prod-v0.1.9) · [Prod history](prod/README.md) · [All releases](https://github.com/faiz03-glicth/teras-releases/releases)
 
 ### Prod or Sandbox?
 
@@ -112,12 +111,13 @@ Updating keeps your data. Install the new version over the old one.
   <img src="screens/f-offline.jpg" width="200" alt="Saved on this phone">
 </p>
 
-**Also included:** 1,123 exercises, each with a picture and a demo you can play; a short tour on first use; Bahasa Melayu and English; Gold and Grey themes in dark and light.
+**Also included:** 1,123 exercises, each with a picture and a demo you can play; a short tour on first use; Bahasa Melayu and English; Gold and Grey themes in dark and light, and the Winter look.
 
 ## Release history
 
 | Version | Date | What changed |
 |---|---|---|
+| 0.7.4 (Prod 0.1.9) | 29 Nov 2026 | Winter look (day and night) on the theme wheel, Winter share pictures. Smoother theme switch and month sheet. History month summary, recent exercises in the library. Send feedback. Clock rests while locked. |
 | 0.7.2 (Prod 0.1.8) | 24 Nov 2026 | Supersets, drop sets and pyramids. Weight per hand, bodyweight sets, hold to reorder, rest timer from the clock. History Workout with search and repeat. Import from Hevy, Strong, FitNotes; export and backup. Training stats. Share picture editing. 53 new exercises. Rest alarm at full volume. |
 | 0.7.0 | 21 Nov 2026 | Pick days from the wave. Show more on Home. Smoother search and wave, faster cold start. New Profile look. Build number in Settings. |
 | 0.6.3 | 13 Nov 2026 | Profile shows the real version. Google sign-in fix. Sync times out after 30 seconds and cancels in the background. No telemetry. |

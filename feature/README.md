@@ -1,7 +1,7 @@
 # Features
 
 Everything Teras does, by area, and the version that brought it. Updated with every release.
-Last updated 24 November 2026 (0.7.2).
+Last updated 29 November 2026 (0.7.4).
 
 ## Logging a workout
 
@@ -83,6 +83,8 @@ Last updated 24 November 2026 (0.7.2).
 | Body model: male or female, Polygon or Detailed | 0.6.0 |
 | Simple look | 0.6.0 |
 | Warmer, softer Light theme | 0.7.0 |
+| Winter look, day and night, with Winter share backgrounds | 0.7.4 |
+| Theme switch without a stutter | 0.7.4 |
 
 ## Getting started
 

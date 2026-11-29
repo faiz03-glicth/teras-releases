@@ -1,6 +1,38 @@
 # Performance
 
-**Published 9 November 2026.** Last updated 28 November 2026 (0.1.9, build 7).
+**Published 9 November 2026.** Last updated 29 November 2026 (0.1.9, build 7).
+
+## 0.1.9 against 0.1.8, side by side
+
+Both prod apps on the same phone (Android 16, Mali-G57, 60 Hz), signed in, the same walk five times each,
+alternating rounds, with a 10 second wait after every app start so Android's own start-up work is not counted.
+Each frame is timed from a system trace (Perfetto). Battery 27–29 °C, not charging. Middle of five runs, slowest
+frame of all five.
+
+| Screen | 0.1.8 frames late | 0.1.9 frames late | 0.1.8 slowest | 0.1.9 slowest |
+|---|---:|---:|---:|---:|
+| Home | 1.7% | 2.3% | 171 ms | 132 ms |
+| Live workout | 2.8% | 0.3% | 135 ms | 63 ms |
+| Workout | 0.1% | 2.4% | 61 ms | 100 ms |
+| Profile | 0% | 0.6% | 68 ms | 62 ms |
+| Calendar | 0.4% | 1.4% | 160 ms | 377 ms |
+| Records | 1.2% | 0.5% | 104 ms | 425 ms |
+| Exercise detail | 1.0% | 1.8% | 77 ms | 65 ms |
+| Exercise library | 0% | 0.9% | 18 ms | 154 ms |
+| History | 1.2% | 1.2% | 33 ms | 117 ms |
+| Settings | 0.9% | 0.7% | 167 ms | 431 ms |
+| Ranks | 2.0% | 0.8% | 118 ms | 94 ms |
+| Start-up (cold, middle of ~45) | 1,480 ms | 1,547 ms | | |
+
+"Frames late" is the share of frames that took longer than 16.7 ms, one frame at 60 Hz.
+
+**What it says.** Every screen keeps under 3% of frames late on both builds, far inside our 22% limit. 0.1.9 is
+clearly smoother in a live workout and on Ranks, and has a few more late frames on Workout, Calendar and the
+library. The 300–430 ms frames on Calendar, Records and Settings happened once each in 40+ runs; they are being
+traced. Start-up is about 70 ms slower, from the Winter look's fonts being ready to load.
+
+**Next.** The new goal is under 1% of frames late on every screen and no frame over 33 ms. Work starts with the
+Workout screen, where several text changes land in the same frame.
 
 ## 0.1.9: a fairer way to measure
 

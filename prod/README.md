@@ -10,6 +10,13 @@ Releases: tags starting with `prod-` (for example `prod-v0.1.7`) on the [release
 
 ## History
 
+### 0.1.9 (build 7), 29 November 2026
+Everything from SandBoxTeras 0.7.4:
+- Winter look on the theme wheel's Looks card, in day and night, with Winter share backgrounds.
+- Smoother theme switching and month sheet; the workout clock stops redrawing while locked.
+- History month summary card; recent exercises first in the library; logged days without details show just a dot.
+- Send feedback from Settings. Measured against 0.1.8 on the [performance page](../performance/README.md).
+
 ### 0.1.8 (build 6), 24 November 2026
 Everything from SandBoxTeras 0.7.2:
 - Live workout: supersets, drop sets and pyramids (spotted for you, or made from the menu), weight per hand, bodyweight sets, hold to reorder, rest timer from the clock.
