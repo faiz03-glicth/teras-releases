@@ -10,6 +10,9 @@ Releases: tags starting with `prod-` (for example `prod-v0.1.7`) on the [release
 
 ## History
 
+### 0.1.9.1 (build 8), 29 November 2026
+- Fixed: in the Winter look, the Home title ("Home" / "Utama") no longer breaks into pieces on narrower phones.
+
 ### 0.1.9 (build 7), 29 November 2026
 Everything from SandBoxTeras 0.7.4:
 - Winter look on the theme wheel's Looks card, in day and night, with Winter share backgrounds.

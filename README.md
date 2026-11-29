@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/faiz03-glicth/teras-releases/releases/tag/prod-v0.1.9"><b>Download Teras 0.1.9 (Prod)</b></a>
+  <a href="https://github.com/faiz03-glicth/teras-releases/releases/tag/prod-v0.1.9.1"><b>Download Teras 0.1.9.1 (Prod)</b></a>
   &nbsp;·&nbsp; Android and iPhone &nbsp;·&nbsp; Bahasa Melayu and English
 </p>
 
@@ -22,14 +22,14 @@
 
 ## Latest release
 
-**Teras 0.1.9 (build 7), Prod**, 29 November 2026
+**Teras 0.1.9.1 (build 8), Prod**, 29 November 2026 (0.1.9 plus a fix: the Winter Home title no longer breaks into pieces)
 
 - Winter: a new look on the theme wheel, with a day and a night, and Winter share pictures.
 - Switching themes no longer stutters.
 - A month summary on History and your recent exercises first in the library.
 - Send feedback from Settings; the workout clock rests while the phone is locked.
 
-[Download Teras 0.1.9](https://github.com/faiz03-glicth/teras-releases/releases/tag/prod-v0.1.9) · [Prod history](prod/README.md) · [All releases](https://github.com/faiz03-glicth/teras-releases/releases)
+[Download Teras 0.1.9.1](https://github.com/faiz03-glicth/teras-releases/releases/tag/prod-v0.1.9.1) · [Prod history](prod/README.md) · [All releases](https://github.com/faiz03-glicth/teras-releases/releases)
 
 ### Prod or Sandbox?
 
